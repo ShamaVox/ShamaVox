@@ -6,9 +6,9 @@
 
 - **AI that works on real data, not just in demos.** I built a multi-agent platform that went from 45% to 98%+ first-pass success and lifted revenue ~20% per store.
 - **Speed without breaking things.** I moved Alexa to weekly releases across 250M+ devices, and took an engineering org from 20+ production incidents a week to zero.
-- **Products and teams built from zero.** Three startups as technical co-founder & CTO, and engineering orgs scaled at Amazon, Aspiration and MNTN.
+- **Products and teams built from zero.** Three startups as technical co-founder & CTO (including Suede, 2025 to June 2026), and engineering orgs scaled at Amazon, Aspiration and MNTN.
 
-**Now:** Technical Cofounder & CTO @FashionTech, Founder & CEO @FamTech and Building Plumbline: Quality Infrastructure for AI Agents.
+**Now:** CTO at a stealth fashion-tech startup (since Sept 2026) and CEO at Shama AI Ventures (since Oct 2026), building Plumbline: Quality Infrastructure for AI Agents.
 
 **Background:** Technical co-founder & CTO ×3 · Senior Director of Engineering · Google · LinkedIn · Visa · Amazon
 
